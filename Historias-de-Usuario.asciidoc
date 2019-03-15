@@ -1,0 +1,23 @@
+1. Yo como usuario quiero un juego de escritorio estilo scrabble con una tablero de 15x15 para que que sea como el juego original.
+2. Yo como usuario quiero que se pueda crear palabras horizontalmente o verticalmente para que sigan un orden de construcción.
+3. Yo como usuario quiero que se pueda jugar entre 2, 3 o 4 personas para que sea más divertido.
+4. Yo como usuario quiero que al inicio del juego se asigne un número específico de fichas aleatoriamente para que sea un inicio justo.
+5. Yo como usuario quiero que cada ficha tenga un valor fijo y uno especifico de la posición para que haya una puntuación fija.
+6. Yo como usuario quiero que cada palabra formada obtenga un valor según las letras y las posiciones para que haya una estrategia.
+7. Yo como usuario quiero que hayan en total 100 fichas, dos en blanco que son comodines para que que hayan muchas combinaciones.
+8. Yo como usuario quiero que las letras tengan una puntuación según su frecuencia (especificación en las intrucciones) para que se premie el uso de letras difíciles.
+9. Yo como usuario quiero que el juego sea un multiplayer cliente-servidor para que sea más versatil la comunicación.
+10.Yo como usuario quiero que la sala del servidor maneje la puntuación de los jugadores y el estado del tablero para que todos los jugadores vean lo mismo.
+11.Yo como usuario quiero que el servidor tenga una un diccionario en un archivo con muchas palabras que valide las palabras para que sea una evaluación justa.
+12.Yo como usuario quiero que la aplicación tenga una ventana inical con opción de crear servidor y unirse a un juego para que existan esas dos opciones.
+13.Yo como usuario quiero que cada sala creada tenga un código de 6 dígitos para compartir el juego para que se puedan juntar a jugar con amigos.
+14. Yo como usuario quiero que si la sala está llena se muestre un error para que esté claro el fallo.
+15. Yo como usuario quiero que para unirse se debe especificar al nombre del jugador para que se puedan identificar entre sí.
+16. Yo como usuario quiero que la aplicación del cliente tenga un archivo con IP, puerto y teléfono del experto para que se conecte automáticamente.
+17. Yo como usuario quiero que el usuario pueda arrastrar fichas y presionar un botón para terminar el turno para que sea como el juego original.
+18. Yo como usuario quiero que el servidor valide su palabra formada para que se valide correctamente la palabra.
+19. Yo como usuario quiero que si la palabra no es válida entonces se da la opción de reintentar o llamar al experto para que sea más justa la evaluación.
+20. Yo como usuario quiero que si se llama al experto el experto responde validando o no la palabra para que que se cubran casos no conocidos.
+21. Yo como usuario quiero que si el experto responde "SI" se dan los puntos y se agrega al diccionario para que el experto decida.
+22. Yo como usuario quiero que cada palabra válida se agregue a la cuadrícula y se muestre para que todos vean el mismo tablero.
+23. Yo como usuario quiero que cuando un jugador se quede sin letras gana para que halla una condición de victoria.que
