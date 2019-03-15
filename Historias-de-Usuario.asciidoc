@@ -23,8 +23,8 @@
 23. Yo como usuario quiero que cuando un jugador se quede sin letras gana para que halla una condición de victoria.
 
 ## Features
--Historia de usuario 1: tablero 15x15
--Historia de usuario 2: formar palabras
+- Historia de usuario 1: tablero 15x15
+- Historia de usuario 2: formar palabras
 -Historia de usuario 3: de 2 a 4 personas
 -Historia de usuario 4: asignación inicial de fichas
 -Historia de usuario 5: valor de ficha
