@@ -1,0 +1,18 @@
+###  Instituto Tecnológico de Costa Rica
+
+###  Ingeniería en Computadores
+
+###  Algoritmos y Estructuras de Datos 2
+
+###  Grupo 2
+
+
+
+###  Proyecto 1
+
+###  Profesor: Luis Diego Noguera Mena
+
+###  Estudiantes: 
+###             Juan Pablo Alvarado
+###  		Sahid Rojas          2018319311
+###		Wajib Zaglul         2018099304
