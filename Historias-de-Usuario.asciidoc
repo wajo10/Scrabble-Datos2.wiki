@@ -7,10 +7,10 @@
 7. Yo como usuario quiero que hayan en total 100 fichas, dos en blanco que son comodines para que que hayan muchas combinaciones.
 8. Yo como usuario quiero que las letras tengan una puntuación según su frecuencia (especificación en las intrucciones) para que se premie el uso de letras difíciles.
 9. Yo como usuario quiero que el juego sea un multiplayer cliente-servidor para que sea más versatil la comunicación.
-10.Yo como usuario quiero que la sala del servidor maneje la puntuación de los jugadores y el estado del tablero para que todos los jugadores vean lo mismo.
-11.Yo como usuario quiero que el servidor tenga una un diccionario en un archivo con muchas palabras que valide las palabras para que sea una evaluación justa.
-12.Yo como usuario quiero que la aplicación tenga una ventana inical con opción de crear servidor y unirse a un juego para que existan esas dos opciones.
-13.Yo como usuario quiero que cada sala creada tenga un código de 6 dígitos para compartir el juego para que se puedan juntar a jugar con amigos.
+10. Yo como usuario quiero que la sala del servidor maneje la puntuación de los jugadores y el estado del tablero para que todos los jugadores vean lo mismo.
+11. Yo como usuario quiero que el servidor tenga una un diccionario en un archivo con muchas palabras que valide las palabras para que sea una evaluación justa.
+12. Yo como usuario quiero que la aplicación tenga una ventana inical con opción de crear servidor y unirse a un juego para que existan esas dos opciones.
+13. Yo como usuario quiero que cada sala creada tenga un código de 6 dígitos para compartir el juego para que se puedan juntar a jugar con amigos.
 14. Yo como usuario quiero que si la sala está llena se muestre un error para que esté claro el fallo.
 15. Yo como usuario quiero que para unirse se debe especificar al nombre del jugador para que se puedan identificar entre sí.
 16. Yo como usuario quiero que la aplicación del cliente tenga un archivo con IP, puerto y teléfono del experto para que se conecte automáticamente.
