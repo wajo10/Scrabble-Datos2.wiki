@@ -23,26 +23,26 @@
 23. Yo como usuario quiero que cuando un jugador se quede sin letras gana para que halla una condición de victoria.
 
 ## Features
-Historia de usuario 1: tablero 15x15
-Historia de usuario 2: formar palabras
-Historia de usuario 3: de 2 a 4 personas
-Historia de usuario 4: asignación inicial de fichas
-Historia de usuario 5: valor de ficha
-Historia de usuario 6: asignar valor por palabra
-Historia de usuario 7: 98 fichas específicas 2 comodines
-Historia de usuario 8: valor por frecuencia
-Historia de usuario 9: cliente-servidor
-Historia de usuario 10: Manejo de puntuación (servidor)
-Historia de usuario 11: Diccionario del servidor
-Historia de usuario 12: Ventana inicial, crear o unirse
-Historia de usuario 13: Código para compartir juego
-Historia de usuario 14: Error por sala llena
-Historia de usuario 15: Nombre del jugador
-Historia de usuario 16: Archivo del cliente
-Historia de usuario 17: Arrastrar fichas y terminar turno
-Historia de usuario 18: Validación de palabra
-Historia de usuario 19: Opción de reintentar o llamar experto
-Historia de usuario 20: SMS al experto
-Historia de usuario 21: Respuesta "SI" del experto
-Historia de usuario 22: Agregar palabra al tablero
-Historia de usuario 23: Victoria por quedarse sin letras
+-Historia de usuario 1: tablero 15x15
+-Historia de usuario 2: formar palabras
+-Historia de usuario 3: de 2 a 4 personas
+-Historia de usuario 4: asignación inicial de fichas
+-Historia de usuario 5: valor de ficha
+-Historia de usuario 6: asignar valor por palabra
+-Historia de usuario 7: 98 fichas específicas 2 comodines
+-Historia de usuario 8: valor por frecuencia
+-Historia de usuario 9: cliente-servidor
+-Historia de usuario 10: Manejo de puntuación (servidor)
+-Historia de usuario 11: Diccionario del servidor
+-Historia de usuario 12: Ventana inicial, crear o unirse
+-Historia de usuario 13: Código para compartir juego
+-Historia de usuario 14: Error por sala llena
+-Historia de usuario 15: Nombre del jugador
+-Historia de usuario 16: Archivo del cliente
+-Historia de usuario 17: Arrastrar fichas y terminar turno
+-Historia de usuario 18: Validación de palabra
+-Historia de usuario 19: Opción de reintentar o llamar experto
+-Historia de usuario 20: SMS al experto
+-Historia de usuario 21: Respuesta "SI" del experto
+-Historia de usuario 22: Agregar palabra al tablero
+-Historia de usuario 23: Victoria por quedarse sin letras
