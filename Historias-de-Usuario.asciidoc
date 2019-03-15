@@ -20,4 +20,6 @@
 20. Yo como usuario quiero que si se llama al experto el experto responde validando o no la palabra para que que se cubran casos no conocidos.
 21. Yo como usuario quiero que si el experto responde "SI" se dan los puntos y se agrega al diccionario para que el experto decida.
 22. Yo como usuario quiero que cada palabra válida se agregue a la cuadrícula y se muestre para que todos vean el mismo tablero.
-23. Yo como usuario quiero que cuando un jugador se quede sin letras gana para que halla una condición de victoria.que
+23. Yo como usuario quiero que cuando un jugador se quede sin letras gana para que halla una condición de victoria.
+
+## Features
