@@ -21,6 +21,8 @@
 21. Yo como usuario quiero que si el experto responde "SI" se dan los puntos y se agrega al diccionario para que el experto decida.
 22. Yo como usuario quiero que cada palabra válida se agregue a la cuadrícula y se muestre para que todos vean el mismo tablero.
 23. Yo como usuario quiero que cuando un jugador se quede sin letras gana para que halla una condición de victoria.
+24. Yo como usuario quiero que cada jugador tenga siempre 7 fichas, osea que al terminar su turno se le repongan las que haya usado para que se sigan las reglas del juego original.
+25. Yo como usuario quiero que al finalizar el juego el ganador sea quien acumule más puntos para que haya una condición de victoria. 
 
 ## Features
 - Historia de usuario 1: tablero 15x15
@@ -46,3 +48,5 @@
 - Historia de usuario 21: Respuesta "SI" del experto
 - Historia de usuario 22: Agregar palabra al tablero
 - Historia de usuario 23: Victoria por quedarse sin letras
+- Historia de usuario 24: Reponer las 7 fichas
+- Historia de usuario 25: Victoria por puntos
