@@ -1,1 +1,2 @@
-d
+* Lista enlazada: Se compone de nodos, donde la lista solo almacena el primer nodo y que referencia al siguiente y así sucesivamente. Se usa ampliamente para almacenar un conjunto de tamaño variable como las fichas jugadas o las palabras formadas.
+* Matriz: Es un array de arrays, en este caso el primer array se le llama fila y el segundo columna, por lo que los datos se pueden ubicar en matriz usando "matriz1[fila][columna]". Esta estructura se usa para el tablero tanto del cliente como del servidor.
