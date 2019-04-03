@@ -1,1 +1,7 @@
-hgfh
+1. Algoritmo de búsqueda de palabras: Este algoritmo tiene dos partes: palabra pincipal y palabras perpendiculares.
+a. palabra principal: El primer caso consiste en obtener el sentido (vertical u horizontal) de un conjunto de fichas a partir de las dos primeras colocadas. Luego se busca la menor ficha (menor en fila o columna) de las colocadas, una vez ahí se busca si el tablero no tiene alguna letra incluso menor. Luego se obtiene un "menor absoluto", de ahí se lee hacia a abajo o derecha dependiendo del sentido y se obtiene la palabra principal.
+b. palabras perpendiculares: Para cada ficha colocada, usa el proceso de "palabra principal" pero invierte el sentido para que ahora sea una búsqueda perpendicular.
+
+2. Algoritmo de validación: Toma una string de una palabra detectada, luego carga un txt del diccionario, toma la primera línea y la compara con la palabra detectada así hasta que la línea del diccionario coincida o nunca encuentre la palabra, de esos dos casos determina si la palabra es válida o no.
+
+3. Algoritmos de serilización: se usa la biblioteca "rapidjson", se crea una string estándar depiendiendo de la serialización deseada, y con rapidjson se modifican los campos para que contengan los parámetros a serializar. En el caso de deserialización se extrean campos conocidos usando  rapidjson de nuevo y estos compos se almacenan en punteros designados en los parámetros.
