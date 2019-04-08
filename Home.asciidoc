@@ -13,6 +13,6 @@
 ###  Profesor: Luis Diego Noguera Mena
 
 ###  Estudiantes: 
-###             Juan Pablo Alvarado
+###             Juan Pablo Alvarado  2018135360
 ###  		Sahid Rojas          2018319311
 ###		Wajib Zaglul         2018099304
