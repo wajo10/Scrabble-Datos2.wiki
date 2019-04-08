@@ -1,1 +1,3 @@
-d
+* A veces, cuando el pc del servidor es también un jugador, los mensajes se intercalan de forma indeseada
+* En la deserialización del json, la biblioteca RapidJson tiene problemas aleatorios después de algún tiempo de uso. Estos problemas surgen en pocas ocasiones pero no se les da seguimiento debido a que son internos de la biblioteca
+* Si un jugador intenta unirse a una sala que no existe, no podrá unirse luego cuando sí esté creada. Se tiene la hipótesis de que buscar una sala que no existe bloquea la creación o acceso futuro de esta.
