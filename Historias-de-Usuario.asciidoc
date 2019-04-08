@@ -50,5 +50,7 @@
 - Historia de usuario 23: Victoria por quedarse sin letras
 - Historia de usuario 24: Reponer las 7 fichas
 - Historia de usuario 25: Victoria por puntos
-###Descompocision de Historias de Usuario en Tareas
+
+## Descompocision de Historias de Usuario en Tareas
+
 https://docs.google.com/spreadsheets/d/1boWutjB-lLQLAoSkLbs5z-Ahs_Jrw2t7KMeoGYX5gcM/edit?usp=sharing
